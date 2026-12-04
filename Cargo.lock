@@ -82,7 +82,7 @@ dependencies = [
 [[package]]
 name = "accesskit_xplat"
 version = "0.2.2"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "accesskit",
  "accesskit_ios",
@@ -443,7 +443,7 @@ dependencies = [
 [[package]]
 name = "blitz-dom"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "accesskit",
  "anyrender",
@@ -457,17 +457,15 @@ dependencies = [
  "debug_timer 0.1.3 (git+https://github.com/DioxusLabs/blitz)",
  "euclid",
  "html-escape",
- "icu_casemap",
- "icu_locale_core",
- "icu_properties",
- "icu_segmenter",
  "image",
  "keyboard-types 0.8.3",
  "kurbo",
  "linebender_resource_handle",
  "markup5ever",
  "objc2 0.6.5",
+ "parlance",
  "parley",
+ "parley_web",
  "percent-encoding",
  "png",
  "rayon",
@@ -486,14 +484,13 @@ dependencies = [
  "url",
  "usvg",
  "web-time",
- "writeable",
  "wuff",
 ]
 
 [[package]]
 name = "blitz-html"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -504,7 +501,7 @@ dependencies = [
 [[package]]
 name = "blitz-net"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "blitz-traits",
  "data-url",
@@ -516,7 +513,7 @@ dependencies = [
 [[package]]
 name = "blitz-paint"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "anyrender",
  "anyrender_svg",
@@ -536,7 +533,7 @@ dependencies = [
 [[package]]
 name = "blitz-shell"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "accesskit",
  "accesskit_xplat",
@@ -559,7 +556,7 @@ dependencies = [
 [[package]]
 name = "blitz-traits"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "atomic_refcell",
  "bitflags",
@@ -611,9 +608,9 @@ dependencies = [
 
 [[package]]
 name = "brotli-decompressor"
-version = "6.4.1"
+version = "6.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "50986a054f56ca3e15382f3c09abee2bf494c00311b238daae118a06bc1c15f1"
+checksum = "968e28b51837a735d00f25c8d10cca6ab376cec4813a65bb8eab1bbce97502c2"
 dependencies = [
  "alloc-no-stdlib",
 ]
@@ -1155,7 +1152,7 @@ checksum = "da220af51a1a335e9a930beaaef53d261e41ea9eecfb3d973a3ddae1a7284b9c"
 [[package]]
 name = "debug_timer"
 version = "0.1.3"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 
 [[package]]
 name = "derive_more"
@@ -1574,7 +1571,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "android-activity",
  "anyrender",
@@ -1609,7 +1606,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native-dom"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -4147,6 +4144,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "parley_web"
+version = "0.1.0"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+dependencies = [
+ "icu_casemap",
+ "icu_locale_core",
+ "icu_properties",
+ "icu_segmenter",
+ "parley",
+ "writeable",
+]
+
+[[package]]
 name = "parse-lines"
 version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4337,16 +4347,16 @@ dependencies = [
 
 [[package]]
 name = "polling"
-version = "3.11.0"
+version = "3.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218"
+checksum = "7ef68681b8567f8908e84dbaf3e0ca8d6200671d9c4b6b791b6ced20341465bb"
 dependencies = [
  "cfg-if",
  "concurrent-queue",
  "hermit-abi",
  "pin-project-lite",
  "rustix",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
@@ -4888,9 +4898,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.47"
+version = "0.23.48"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ac0e747c10d93d873fd4c50b26ef47ad92d1bfb48f6922003bb514070f6e88c"
+checksum = "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
 dependencies = [
  "aws-lc-rs",
  "once_cell",
@@ -5583,7 +5593,7 @@ dependencies = [
 [[package]]
 name = "stylo_taffy"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3"
+source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
 dependencies = [
  "bitflags",
  "stylo",
@@ -7756,9 +7766,9 @@ checksum = "acf4d1bc32aa46eec18caa634ec3cf4c05bfa151f12b93b510b15190f69a1ca8"
 
 [[package]]
 name = "xcursor"
-version = "0.3.11"
+version = "0.3.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "163b33ed8786455e2fa5d72f554057ce3f3182425434f756cd39c99839d88e23"
+checksum = "083a6e8d274c0502e7dc9b37f9bc26fdaf666efc9002c38815ea50d19a179aac"
 
 [[package]]
 name = "xkbcommon-dl"
