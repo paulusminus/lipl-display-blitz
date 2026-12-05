@@ -82,7 +82,7 @@ dependencies = [
 [[package]]
 name = "accesskit_xplat"
 version = "0.2.2"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "accesskit",
  "accesskit_ios",
@@ -278,7 +278,7 @@ dependencies = [
  "peniko",
  "pollster 1.0.3",
  "raw-window-handle",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "vello_common",
  "vello_gpu",
  "wasm-bindgen",
@@ -443,7 +443,7 @@ dependencies = [
 [[package]]
 name = "blitz-dom"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "accesskit",
  "anyrender",
@@ -490,7 +490,7 @@ dependencies = [
 [[package]]
 name = "blitz-html"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -501,7 +501,7 @@ dependencies = [
 [[package]]
 name = "blitz-net"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "blitz-traits",
  "data-url",
@@ -513,7 +513,7 @@ dependencies = [
 [[package]]
 name = "blitz-paint"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "anyrender",
  "anyrender_svg",
@@ -533,7 +533,7 @@ dependencies = [
 [[package]]
 name = "blitz-shell"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "accesskit",
  "accesskit_xplat",
@@ -556,7 +556,7 @@ dependencies = [
 [[package]]
 name = "blitz-traits"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "atomic_refcell",
  "bitflags",
@@ -688,9 +688,9 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.12.0"
+version = "1.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66"
+checksum = "53b4e5299ae8fd0d9e848f3efafd5b4feed729b8c731df9d62375cb1efdc3f4e"
 dependencies = [
  "find-msvc-tools",
  "jobserver",
@@ -1152,7 +1152,7 @@ checksum = "da220af51a1a335e9a930beaaef53d261e41ea9eecfb3d973a3ddae1a7284b9c"
 [[package]]
 name = "debug_timer"
 version = "0.1.3"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 
 [[package]]
 name = "derive_more"
@@ -1291,7 +1291,7 @@ dependencies = [
  "futures-util",
  "generational-box 0.7.10",
  "longest-increasing-subsequence",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "rustversion",
  "serde",
  "slab",
@@ -1548,7 +1548,7 @@ checksum = "faa22cc3431e7efdbae28069542a1763c977d5edbe4d4fbfb0b7667b9c9966e9"
 dependencies = [
  "js-sys",
  "lazy-js-bundle 0.7.10",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "sledgehammer_bindgen",
  "sledgehammer_utils",
  "wasm-bindgen",
@@ -1571,7 +1571,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "android-activity",
  "anyrender",
@@ -1606,7 +1606,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native-dom"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -1654,7 +1654,7 @@ dependencies = [
  "futures-util",
  "generational-box 0.7.10",
  "parking_lot",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "tracing",
  "warnings",
 ]
@@ -1670,7 +1670,7 @@ dependencies = [
  "futures-util",
  "generational-box 0.8.0-alpha.4",
  "parking_lot",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "tracing",
  "warnings",
 ]
@@ -1713,7 +1713,7 @@ dependencies = [
  "futures-util",
  "generational-box 0.8.0-alpha.4",
  "longest-increasing-subsequence",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "rustversion",
  "serde",
  "slab",
@@ -1769,7 +1769,7 @@ dependencies = [
  "gloo-timers",
  "js-sys",
  "lazy-js-bundle 0.7.10",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "send_wrapper",
  "serde",
  "serde-wasm-bindgen",
@@ -1971,9 +1971,9 @@ dependencies = [
 
 [[package]]
 name = "find-msvc-tools"
-version = "0.1.16"
+version = "0.1.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8"
+checksum = "f35b0b9b788e7109a8eb0607f5c8a13495edee3ef8e246f60f0664a7cd25b277"
 
 [[package]]
 name = "fixedbitset"
@@ -4146,7 +4146,7 @@ dependencies = [
 [[package]]
 name = "parley_web"
 version = "0.1.0"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "icu_casemap",
  "icu_locale_core",
@@ -4495,7 +4495,7 @@ dependencies = [
  "pin-project-lite",
  "quinn-proto",
  "quinn-udp",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "rustls",
  "socket2",
  "thiserror 2.0.21",
@@ -4517,7 +4517,7 @@ dependencies = [
  "rand 0.10.4",
  "rand_pcg",
  "ring",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "rustls",
  "rustls-pki-types",
  "slab",
@@ -4870,9 +4870,9 @@ checksum = "08d43f7aa6b08d49f382cde6a7982047c3426db949b1424bc4b7ec9ae12c6ce2"
 
 [[package]]
 name = "rustc-hash"
-version = "2.1.3"
+version = "2.1.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d"
+checksum = "ca420ddf5554e546a707e0ecb8bd311d505ee00b40982a7064b8bdc48aa59336"
 
 [[package]]
 name = "rustc_version"
@@ -5071,7 +5071,7 @@ dependencies = [
  "log",
  "new_debug_unreachable",
  "precomputed-hash",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "servo_arc",
  "smallvec",
  "to_shmem",
@@ -5501,7 +5501,7 @@ dependencies = [
  "rand 0.8.8",
  "rayon",
  "rayon-core",
- "rustc-hash 2.1.3",
+ "rustc-hash 2.1.4",
  "selectors",
  "serde",
  "servo_arc",
@@ -5593,7 +5593,7 @@ dependencies = [
 [[package]]
 name = "stylo_taffy"
 version = "0.3.0-beta.6"
-source = "git+https://github.com/DioxusLabs/blitz#e01e5250e5bf9a44e4773f560a68985480cb6110"
+source = "git+https://github.com/DioxusLabs/blitz#56fe76f189d1c5b092d82d96f59b77728e5adcce"
 dependencies = [
  "bitflags",
  "stylo",
