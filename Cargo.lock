@@ -443,7 +443,7 @@ dependencies = [
 [[package]]
 name = "blitz-dom"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "accesskit",
  "anyrender",
@@ -490,7 +490,7 @@ dependencies = [
 [[package]]
 name = "blitz-html"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -501,7 +501,7 @@ dependencies = [
 [[package]]
 name = "blitz-net"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "blitz-traits",
  "data-url",
@@ -513,7 +513,7 @@ dependencies = [
 [[package]]
 name = "blitz-paint"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "anyrender",
  "anyrender_svg",
@@ -533,7 +533,7 @@ dependencies = [
 [[package]]
 name = "blitz-shell"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "accesskit",
  "accesskit_xplat",
@@ -546,12 +546,15 @@ dependencies = [
  "dpi",
  "futures-util",
  "keyboard-types 0.8.3",
+ "objc2-app-kit 0.3.2",
+ "objc2-ui-kit 0.3.2",
  "raw-window-handle",
  "rfd",
  "url",
  "wasm-bindgen",
  "web-sys",
  "web-time",
+ "windows-sys 0.61.2",
  "winit",
  "winit-core",
 ]
@@ -559,7 +562,7 @@ dependencies = [
 [[package]]
 name = "blitz-traits"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "atomic_refcell",
  "bitflags",
@@ -1155,7 +1158,7 @@ checksum = "da220af51a1a335e9a930beaaef53d261e41ea9eecfb3d973a3ddae1a7284b9c"
 [[package]]
 name = "debug_timer"
 version = "0.1.3"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 
 [[package]]
 name = "derive_more"
@@ -1574,7 +1577,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "android-activity",
  "anyrender",
@@ -1613,7 +1616,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native-dom"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -2540,9 +2543,9 @@ dependencies = [
 
 [[package]]
 name = "hyper-util"
-version = "0.1.22"
+version = "0.1.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "94af64f0498600fb68aac31ebe9a148489f3f12b989fc22072be2b82368e268a"
+checksum = "3ed6bc133d1596e01ed1c7cffec4c4e3cf6de9ff0e22bd3e805c89977614a2a7"
 dependencies = [
  "base64",
  "bytes",
@@ -4012,9 +4015,9 @@ checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
 
 [[package]]
 name = "openssl-src"
-version = "400.1.0+4.1.0"
+version = "400.1.1+4.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "beb32669a3bd9a4c093f25e7a91a39e6ccc8cf66f60e5acc3c6e1dbd5140ee0e"
+checksum = "3d7dbf75536463b8819db223632b7feac23407bdb4297487b19973883726e4de"
 dependencies = [
  "cc",
 ]
@@ -4142,7 +4145,7 @@ dependencies = [
 [[package]]
 name = "parley_web"
 version = "0.2.0"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "icu_casemap",
  "icu_locale_core",
@@ -4760,9 +4763,9 @@ checksum = "19b30a45b0cd0bcca8037f3d0dc3421eaf95327a17cad11964fb8179b4fc4832"
 
 [[package]]
 name = "reqwest"
-version = "0.13.5"
+version = "0.13.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "16a1cfa75cc186dd73d5818e510e042e40927bccc9c236b061cea97e1eb08029"
+checksum = "0e0653e9e1f72c9407e6ce9b60f1b71b1a8a1d73ad6ba82a8060205ac785ebe6"
 dependencies = [
  "base64",
  "bytes",
@@ -5584,7 +5587,7 @@ dependencies = [
 [[package]]
 name = "stylo_taffy"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#5a130bcb418d6d51215196f982bf7b26a73d4512"
+source = "git+https://github.com/DioxusLabs/blitz#b439e7440eabbc74e69a6ec311c3311ba12943ee"
 dependencies = [
  "bitflags",
  "stylo",
@@ -6033,15 +6036,16 @@ dependencies = [
 
 [[package]]
 name = "tower-http"
-version = "0.6.11"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4cfcf7e2740e6fc6d4d688b4ef00650406bb94adf4731e43c096c3a19fe40840"
+checksum = "08a05a66a4fdd61cbbe0a1d755ffe0ca6aba159dd4820936a0ff8a8278245b9c"
 dependencies = [
  "bitflags",
  "bytes",
  "futures-util",
  "http",
  "http-body",
+ "percent-encoding",
  "pin-project-lite",
  "tower",
  "tower-layer",
