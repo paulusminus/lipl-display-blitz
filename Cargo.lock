@@ -101,9 +101,9 @@ checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
 
 [[package]]
 name = "adler32furious"
-version = "0.1.2"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5a7de6b57eacbfc41e2b56113b8ddc1e884ec7f65c10f8613d90923444f195bc"
+checksum = "50728490b66730cd4c31f60e94bcc7e28cbbecd088a0896fa4356eae549dbcaf"
 
 [[package]]
 name = "aho-corasick"
@@ -142,7 +142,7 @@ dependencies = [
  "ndk-context",
  "ndk-sys",
  "num_enum",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
 ]
 
 [[package]]
@@ -343,7 +343,7 @@ checksum = "1e479a42d1e9018dfd6bc42c7c719078ec5a9f697a53520cbdf076569af6fcf9"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -443,7 +443,7 @@ dependencies = [
 [[package]]
 name = "blitz-dom"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "accesskit",
  "anyrender",
@@ -490,7 +490,7 @@ dependencies = [
 [[package]]
 name = "blitz-html"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -501,7 +501,7 @@ dependencies = [
 [[package]]
 name = "blitz-net"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "blitz-traits",
  "data-url",
@@ -513,7 +513,7 @@ dependencies = [
 [[package]]
 name = "blitz-paint"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "anyrender",
  "anyrender_svg",
@@ -533,7 +533,7 @@ dependencies = [
 [[package]]
 name = "blitz-shell"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "accesskit",
  "accesskit_xplat",
@@ -562,7 +562,7 @@ dependencies = [
 [[package]]
 name = "blitz-traits"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "atomic_refcell",
  "bitflags",
@@ -644,7 +644,7 @@ checksum = "6a1f896587b6f2c069c73d2f0913e2d590c3990285cd2f0b6aa02b786b4c679c"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -775,7 +775,7 @@ dependencies = [
  "heck",
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -1060,7 +1060,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -1158,7 +1158,7 @@ checksum = "da220af51a1a335e9a930beaaef53d261e41ea9eecfb3d973a3ddae1a7284b9c"
 [[package]]
 name = "debug_timer"
 version = "0.1.3"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 
 [[package]]
 name = "derive_more"
@@ -1229,7 +1229,7 @@ dependencies = [
  "ndk",
  "ndk-context",
  "ndk-sys",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
 ]
 
 [[package]]
@@ -1246,7 +1246,7 @@ dependencies = [
  "ndk-context",
  "ndk-sys",
  "percent-encoding",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "tokio",
 ]
 
@@ -1338,7 +1338,7 @@ dependencies = [
  "serde",
  "serde_json",
  "subsecond 0.7.10",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "tracing",
  "tungstenite 0.28.0",
 ]
@@ -1356,7 +1356,7 @@ dependencies = [
  "serde",
  "serde_json",
  "subsecond 0.8.0-alpha.4",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "tracing",
  "tungstenite 0.29.0",
 ]
@@ -1577,7 +1577,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "android-activity",
  "anyrender",
@@ -1616,7 +1616,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native-dom"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -1811,7 +1811,7 @@ checksum = "c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -1985,7 +1985,7 @@ checksum = "3e91d94c6885390b81782d7ee60fd6583b33907333a8b340de25ccf468353315"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -2137,7 +2137,7 @@ checksum = "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -2328,7 +2328,7 @@ dependencies = [
  "hashbrown 0.16.1",
  "log",
  "presser",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "windows",
 ]
 
@@ -2865,7 +2865,7 @@ dependencies = [
  "jni-sys 0.4.1",
  "log",
  "simd_cesu8",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "windows-link 0.100.0",
 ]
 
@@ -2879,7 +2879,7 @@ dependencies = [
  "quote",
  "rustc_version",
  "simd_cesu8",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -3210,7 +3210,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bcbdfefbc876b3bd23cec0c03e3bfdee575617743c35df70aa07db76e3082a31"
 dependencies = [
  "serde",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "uuid",
 ]
 
@@ -3261,7 +3261,7 @@ dependencies = [
  "quote",
  "regex-automata",
  "regex-syntax",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -3320,7 +3320,7 @@ dependencies = [
  "manganis-macro",
  "ndk-context",
  "objc2 0.6.5",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
 ]
 
 [[package]]
@@ -3470,7 +3470,7 @@ dependencies = [
  "once_cell",
  "rustc-hash 1.1.0",
  "spirv",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "unicode-ident",
 ]
 
@@ -3496,7 +3496,7 @@ dependencies = [
  "once_cell",
  "rustc-hash 1.1.0",
  "spirv",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "unicode-ident",
 ]
 
@@ -3509,7 +3509,7 @@ dependencies = [
  "hashbrown 0.17.2",
  "indexmap",
  "rustc-hash 1.1.0",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
 ]
 
 [[package]]
@@ -3633,7 +3633,7 @@ dependencies = [
  "proc-macro-crate",
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -4004,7 +4004,7 @@ checksum = "69b95b14a57dba1226deefbd9a1199f14bd1e8fbe47f87166ce2af627c8f7842"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -4145,7 +4145,7 @@ dependencies = [
 [[package]]
 name = "parley_web"
 version = "0.2.0"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "icu_casemap",
  "icu_locale_core",
@@ -4279,7 +4279,7 @@ checksum = "358938fd6df944c1e44bb328b60fb275f13c804aac47ba26a1165d45a3f87756"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -4297,7 +4297,7 @@ dependencies = [
  "bytemuck",
  "pollster 0.4.0",
  "raw-window-handle",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "ultraviolet",
  "wgpu 29.0.4",
 ]
@@ -4497,7 +4497,7 @@ dependencies = [
  "rustc-hash 2.1.5",
  "rustls",
  "socket2",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "tokio",
  "tracing",
  "web-time",
@@ -4520,7 +4520,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "tinyvec",
  "tracing",
  "web-time",
@@ -4967,9 +4967,9 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "ryu"
-version = "1.0.23"
+version = "1.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
+checksum = "a0b8895c1ea5a2cc23198273983716ed391a85079b6e38dc29fcbe4a9e4afe94"
 
 [[package]]
 name = "safe_arch"
@@ -5116,7 +5116,7 @@ checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -5140,7 +5140,7 @@ checksum = "8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -5322,9 +5322,9 @@ checksum = "9b0e903ee191d8f7a8fbf0d712c3a1699d19e04ceba5ad1eb673053c7d938a09"
 
 [[package]]
 name = "smallvec"
-version = "1.16.7"
+version = "1.16.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
+checksum = "b6aa7f1a21ff270100763253ce249fb77ec7838eb9cf1607f9ce5c900478484e"
 
 [[package]]
 name = "smithay-client-toolkit"
@@ -5339,7 +5339,7 @@ dependencies = [
  "log",
  "memmap2",
  "rustix",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wayland-client",
  "wayland-csd-frame",
  "wayland-cursor",
@@ -5587,7 +5587,7 @@ dependencies = [
 [[package]]
 name = "stylo_taffy"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#c3884a04bf10a7b82f1dac3caf93c6f25c375681"
+source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
 dependencies = [
  "bitflags",
  "stylo",
@@ -5630,7 +5630,7 @@ dependencies = [
  "memmap2",
  "serde",
  "subsecond-types 0.7.10",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
@@ -5649,7 +5649,7 @@ dependencies = [
  "memmap2",
  "serde",
  "subsecond-types 0.8.0-alpha.4",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
@@ -5702,9 +5702,9 @@ dependencies = [
 
 [[package]]
 name = "syn"
-version = "3.0.14"
+version = "3.0.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eb102dd243519ded5f695c9d8e4dcf10756668fc35e65f6ed224d41b6f616c01"
+checksum = "6748d478e5cb88a3b8c8c10c8fc0923473780cb4dd5daab8a4218d868aa75347"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -5739,7 +5739,7 @@ checksum = "901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -5813,11 +5813,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.28"
+version = "2.0.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4dc5c747d4823c24c0773989248e657999da4f3e6eba09d54d797c5f3f74dced"
+checksum = "c1dfcc3ba68cfafb6c61ba4d65260ba1bc77fc3491e9f6f29de85a9f48131259"
 dependencies = [
- "thiserror-impl 2.0.28",
+ "thiserror-impl 2.0.29",
 ]
 
 [[package]]
@@ -5833,13 +5833,13 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.28"
+version = "2.0.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "285a655135c72c8fd80c76908cedb9aeff76faef0b3dc113efee16578a50aa0d"
+checksum = "eadf10195abdb4749cc4199321ffc9da4ec62c481aa6d067817aa9ae5b730a15"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
  "unicode-ident",
 ]
 
@@ -5945,7 +5945,7 @@ checksum = "78773a2a397f451582ce068015985c33193cf6dea8b74d2a639fe457b2f07b0e"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -6085,7 +6085,7 @@ checksum = "a1bf18edb3c3149ac77584ae2b04ad490ff938f9acf35a61296cf105509fef64"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
@@ -6162,7 +6162,7 @@ dependencies = [
  "log",
  "rand 0.9.5",
  "sha1",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "utf-8",
 ]
 
@@ -6179,7 +6179,7 @@ dependencies = [
  "log",
  "rand 0.9.5",
  "sha1",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
 ]
 
 [[package]]
@@ -6359,7 +6359,7 @@ dependencies = [
  "peniko",
  "png",
  "smallvec",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
 ]
 
 [[package]]
@@ -6387,7 +6387,7 @@ dependencies = [
  "hashbrown 0.17.2",
  "js-sys",
  "log",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "vello_common",
  "vello_gpu_shaders",
  "wasm-bindgen",
@@ -6517,7 +6517,7 @@ dependencies = [
  "bumpalo",
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
  "wasm-bindgen-shared",
 ]
 
@@ -6752,7 +6752,7 @@ dependencies = [
  "half",
  "itertools",
  "num-traits",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wesl-macros",
  "wgsl-parse",
  "wgsl-types",
@@ -6854,7 +6854,7 @@ dependencies = [
  "raw-window-handle",
  "rustc-hash 1.1.0",
  "smallvec",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wgpu-core-deps-apple 29.0.4",
  "wgpu-core-deps-emscripten 29.0.4",
  "wgpu-core-deps-wasm",
@@ -6889,7 +6889,7 @@ dependencies = [
  "raw-window-handle",
  "rustc-hash 1.1.0",
  "smallvec",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wgpu-core-deps-apple 30.0.2",
  "wgpu-core-deps-emscripten 30.0.2",
  "wgpu-core-deps-windows-linux-android 30.0.2",
@@ -7004,7 +7004,7 @@ dependencies = [
  "raw-window-metal",
  "renderdoc-sys",
  "smallvec",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wasm-bindgen",
  "wayland-sys",
  "web-sys",
@@ -7060,7 +7060,7 @@ dependencies = [
  "renderdoc-sys",
  "smallvec",
  "static_assertions",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wasm-bindgen",
  "wayland-sys",
  "web-sys",
@@ -7146,7 +7146,7 @@ dependencies = [
  "lalrpop-util",
  "lexical",
  "logos",
- "thiserror 2.0.28",
+ "thiserror 2.0.29",
  "wgsl-types",
 ]
 
@@ -7848,7 +7848,7 @@ checksum = "ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
  "synstructure 0.14.0",
 ]
 
@@ -7889,7 +7889,7 @@ checksum = "f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
  "synstructure 0.14.0",
 ]
 
@@ -7931,7 +7931,7 @@ checksum = "c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 3.0.14",
+ "syn 3.0.15",
 ]
 
 [[package]]
