@@ -443,7 +443,7 @@ dependencies = [
 [[package]]
 name = "blitz-dom"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "accesskit",
  "anyrender",
@@ -490,7 +490,7 @@ dependencies = [
 [[package]]
 name = "blitz-html"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -501,7 +501,7 @@ dependencies = [
 [[package]]
 name = "blitz-net"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "blitz-traits",
  "data-url",
@@ -513,7 +513,7 @@ dependencies = [
 [[package]]
 name = "blitz-paint"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "anyrender",
  "anyrender_svg",
@@ -533,7 +533,7 @@ dependencies = [
 [[package]]
 name = "blitz-shell"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "accesskit",
  "accesskit_xplat",
@@ -562,7 +562,7 @@ dependencies = [
 [[package]]
 name = "blitz-traits"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "atomic_refcell",
  "bitflags",
@@ -694,9 +694,9 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.16.0"
+version = "1.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7739e4728d64ba8d226aaa7b43327ae0f9c96845bd55e846e2611132900b3be4"
+checksum = "355a626255fbe048b67062f9259b69c73477cf818a1e6a2d106bc5a02759bf6d"
 dependencies = [
  "find-msvc-tools",
  "jobserver",
@@ -1158,7 +1158,7 @@ checksum = "da220af51a1a335e9a930beaaef53d261e41ea9eecfb3d973a3ddae1a7284b9c"
 [[package]]
 name = "debug_timer"
 version = "0.1.3"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 
 [[package]]
 name = "derive_more"
@@ -1577,7 +1577,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "android-activity",
  "anyrender",
@@ -1616,7 +1616,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native-dom"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -1996,9 +1996,9 @@ checksum = "41f1c187a92e1ee39a2e70ca7c569d53302c13ed721cce8deefe834595263d9f"
 
 [[package]]
 name = "find-msvc-tools"
-version = "0.1.18"
+version = "0.1.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1"
+checksum = "0d1b9ec354a411fa7d951de8ee54c378126d56a67bb89840242de8472ee9322c"
 
 [[package]]
 name = "fixedbitset"
@@ -4145,7 +4145,7 @@ dependencies = [
 [[package]]
 name = "parley_web"
 version = "0.2.0"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "icu_casemap",
  "icu_locale_core",
@@ -5464,9 +5464,9 @@ dependencies = [
 
 [[package]]
 name = "stylo"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "202a9a53d71ee689f532dc79e7ebc969a0f33c22718943166c4b552597ba5c78"
+checksum = "1a4c9aa664efae7656573e22ac65165e8d738f28bbbaf8a202bb41e8276fd98c"
 dependencies = [
  "app_units",
  "arrayvec",
@@ -5524,9 +5524,9 @@ dependencies = [
 
 [[package]]
 name = "stylo_atoms"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e14167e6fe832cf1be1dc9408f577504b13641a1fe68d97954c19a6b10acc055"
+checksum = "c777f42a6f7d9c73df44c0908d336b020c88bbeabe0bf0af7229635ede7555f8"
 dependencies = [
  "string_cache 0.11.0",
  "string_cache_codegen",
@@ -5534,9 +5534,9 @@ dependencies = [
 
 [[package]]
 name = "stylo_derive"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6ae03832a90a0f2586bdeb37bc4b0dc00b25f9d42a8c5f3c5cd876e87a02683c"
+checksum = "d51ae40d979a4addde6dd488b2587c6dd4dee3c4609a09f8f4958aefa3cd17be"
 dependencies = [
  "darling 0.20.11",
  "proc-macro2",
@@ -5547,9 +5547,9 @@ dependencies = [
 
 [[package]]
 name = "stylo_dom"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b6e9911337819ad0280ab3dec279da6285dbc0b93fe678cf8a62f9e49a789a7"
+checksum = "cf3b909a7b7fc6ed49b49563bd3bfff5bd9a9064eb12a1e1faac6e7ee491a3c7"
 dependencies = [
  "bitflags",
  "stylo_malloc_size_of",
@@ -5557,9 +5557,9 @@ dependencies = [
 
 [[package]]
 name = "stylo_malloc_size_of"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f379452948dfeabd07c23da4fb0f662df382da630f32c7b264c6d15ffd05800c"
+checksum = "bf559fc66ec9eb2c9248d6a58141377e5296f721c12271d903554fae7181793c"
 dependencies = [
  "app_units",
  "cssparser",
@@ -5577,9 +5577,9 @@ dependencies = [
 
 [[package]]
 name = "stylo_static_prefs"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c949e988526a38fff0850aebd05c1c047a31a4d1c110ca823d992f7d548f21e0"
+checksum = "01c32622592aeb993190c4dd26c77d3aeae387e3ec693c43c73014f1e597c638"
 dependencies = [
  "toml",
 ]
@@ -5587,7 +5587,7 @@ dependencies = [
 [[package]]
 name = "stylo_taffy"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#d979d5de57334263d45ec5d0c6263bddbbd1f209"
+source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
 dependencies = [
  "bitflags",
  "stylo",
@@ -5597,9 +5597,9 @@ dependencies = [
 
 [[package]]
 name = "stylo_traits"
-version = "0.26.0"
+version = "0.27.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4c1d99cc428ef30c6fbd61f1136f2564d47a2c831b4aa956f9e91c006f6b53d7"
+checksum = "2aad17887ed4dc2f663ffd4f65fdba84e5c077013cbe55ff76856ed839b3dca5"
 dependencies = [
  "app_units",
  "bitflags",
