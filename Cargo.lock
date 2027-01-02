@@ -142,7 +142,7 @@ dependencies = [
  "ndk-context",
  "ndk-sys",
  "num_enum",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -443,7 +443,7 @@ dependencies = [
 [[package]]
 name = "blitz-dom"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "accesskit",
  "anyrender",
@@ -490,7 +490,7 @@ dependencies = [
 [[package]]
 name = "blitz-html"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -501,7 +501,7 @@ dependencies = [
 [[package]]
 name = "blitz-net"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "blitz-traits",
  "data-url",
@@ -513,7 +513,7 @@ dependencies = [
 [[package]]
 name = "blitz-paint"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "anyrender",
  "anyrender_svg",
@@ -533,7 +533,7 @@ dependencies = [
 [[package]]
 name = "blitz-shell"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "accesskit",
  "accesskit_xplat",
@@ -562,7 +562,7 @@ dependencies = [
 [[package]]
 name = "blitz-traits"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "atomic_refcell",
  "bitflags",
@@ -614,9 +614,9 @@ dependencies = [
 
 [[package]]
 name = "brotli-decompressor"
-version = "6.4.2"
+version = "6.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "968e28b51837a735d00f25c8d10cca6ab376cec4813a65bb8eab1bbce97502c2"
+checksum = "0f5c13ab408e307771bbe8d2f0f038907e314ffc443a099f0226c664ce99dd79"
 dependencies = [
  "alloc-no-stdlib",
 ]
@@ -1158,7 +1158,7 @@ checksum = "da220af51a1a335e9a930beaaef53d261e41ea9eecfb3d973a3ddae1a7284b9c"
 [[package]]
 name = "debug_timer"
 version = "0.1.3"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 
 [[package]]
 name = "derive_more"
@@ -1229,7 +1229,7 @@ dependencies = [
  "ndk",
  "ndk-context",
  "ndk-sys",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1246,7 +1246,7 @@ dependencies = [
  "ndk-context",
  "ndk-sys",
  "percent-encoding",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tokio",
 ]
 
@@ -1338,7 +1338,7 @@ dependencies = [
  "serde",
  "serde_json",
  "subsecond 0.7.10",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tracing",
  "tungstenite 0.28.0",
 ]
@@ -1356,7 +1356,7 @@ dependencies = [
  "serde",
  "serde_json",
  "subsecond 0.8.0-alpha.4",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tracing",
  "tungstenite 0.29.0",
 ]
@@ -1577,7 +1577,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "android-activity",
  "anyrender",
@@ -1616,7 +1616,7 @@ dependencies = [
 [[package]]
 name = "dioxus-native-dom"
 version = "0.7.0"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "blitz-dom",
  "blitz-traits",
@@ -2328,7 +2328,7 @@ dependencies = [
  "hashbrown 0.16.1",
  "log",
  "presser",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "windows",
 ]
 
@@ -2865,7 +2865,7 @@ dependencies = [
  "jni-sys 0.4.1",
  "log",
  "simd_cesu8",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "windows-link 0.100.0",
 ]
 
@@ -3210,7 +3210,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bcbdfefbc876b3bd23cec0c03e3bfdee575617743c35df70aa07db76e3082a31"
 dependencies = [
  "serde",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "uuid",
 ]
 
@@ -3320,7 +3320,7 @@ dependencies = [
  "manganis-macro",
  "ndk-context",
  "objc2 0.6.5",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -3470,7 +3470,7 @@ dependencies = [
  "once_cell",
  "rustc-hash 1.1.0",
  "spirv",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "unicode-ident",
 ]
 
@@ -3496,7 +3496,7 @@ dependencies = [
  "once_cell",
  "rustc-hash 1.1.0",
  "spirv",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "unicode-ident",
 ]
 
@@ -3509,7 +3509,7 @@ dependencies = [
  "hashbrown 0.17.2",
  "indexmap",
  "rustc-hash 1.1.0",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -4145,7 +4145,7 @@ dependencies = [
 [[package]]
 name = "parley_web"
 version = "0.2.0"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "icu_casemap",
  "icu_locale_core",
@@ -4297,7 +4297,7 @@ dependencies = [
  "bytemuck",
  "pollster 0.4.0",
  "raw-window-handle",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "ultraviolet",
  "wgpu 29.0.4",
 ]
@@ -4497,7 +4497,7 @@ dependencies = [
  "rustc-hash 2.1.5",
  "rustls",
  "socket2",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tokio",
  "tracing",
  "web-time",
@@ -4520,7 +4520,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tinyvec",
  "tracing",
  "web-time",
@@ -5339,7 +5339,7 @@ dependencies = [
  "log",
  "memmap2",
  "rustix",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wayland-client",
  "wayland-csd-frame",
  "wayland-cursor",
@@ -5587,7 +5587,7 @@ dependencies = [
 [[package]]
 name = "stylo_taffy"
 version = "0.3.0-beta.8"
-source = "git+https://github.com/DioxusLabs/blitz#8ac1c597546187440ef0ba7b1729ca59e5220f9b"
+source = "git+https://github.com/DioxusLabs/blitz#06025c49c4d36304c738b2395a40cf4ef40299a9"
 dependencies = [
  "bitflags",
  "stylo",
@@ -5630,7 +5630,7 @@ dependencies = [
  "memmap2",
  "serde",
  "subsecond-types 0.7.10",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
@@ -5649,7 +5649,7 @@ dependencies = [
  "memmap2",
  "serde",
  "subsecond-types 0.8.0-alpha.4",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
@@ -5813,11 +5813,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.31"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57fbff919f794f6ba95147b59dae8081ef492bc1074df2c8b37ce353e448a76c"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.31",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -5833,9 +5833,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.31"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "297f3dfdf5dc109245ee931890ac18b1c6f7402c64f9d30f011c9130f85afe1e"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -6162,7 +6162,7 @@ dependencies = [
  "log",
  "rand 0.9.5",
  "sha1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "utf-8",
 ]
 
@@ -6179,7 +6179,7 @@ dependencies = [
  "log",
  "rand 0.9.5",
  "sha1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -6359,7 +6359,7 @@ dependencies = [
  "peniko",
  "png",
  "smallvec",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -6387,7 +6387,7 @@ dependencies = [
  "hashbrown 0.17.2",
  "js-sys",
  "log",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "vello_common",
  "vello_gpu_shaders",
  "wasm-bindgen",
@@ -6752,7 +6752,7 @@ dependencies = [
  "half",
  "itertools",
  "num-traits",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wesl-macros",
  "wgsl-parse",
  "wgsl-types",
@@ -6854,7 +6854,7 @@ dependencies = [
  "raw-window-handle",
  "rustc-hash 1.1.0",
  "smallvec",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wgpu-core-deps-apple 29.0.4",
  "wgpu-core-deps-emscripten 29.0.4",
  "wgpu-core-deps-wasm",
@@ -6889,7 +6889,7 @@ dependencies = [
  "raw-window-handle",
  "rustc-hash 1.1.0",
  "smallvec",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wgpu-core-deps-apple 30.0.2",
  "wgpu-core-deps-emscripten 30.0.2",
  "wgpu-core-deps-windows-linux-android 30.0.2",
@@ -7004,7 +7004,7 @@ dependencies = [
  "raw-window-metal",
  "renderdoc-sys",
  "smallvec",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wasm-bindgen",
  "wayland-sys",
  "web-sys",
@@ -7060,7 +7060,7 @@ dependencies = [
  "renderdoc-sys",
  "smallvec",
  "static_assertions",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wasm-bindgen",
  "wayland-sys",
  "web-sys",
@@ -7146,7 +7146,7 @@ dependencies = [
  "lalrpop-util",
  "lexical",
  "logos",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "wgsl-types",
 ]
 
